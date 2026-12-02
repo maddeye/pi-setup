@@ -16,3 +16,6 @@ node_modules/
 
 # Downloaded fd/rg binaries
 bin/
+
+# Claude desktop syncs its built-in skills here
+skills/synced/
