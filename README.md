@@ -29,4 +29,10 @@ My extensions, skills, and a settings template for the [pi](https://github.com/e
 
    All extensions share one `package.json` at the root, so one install covers them all.
 
+4. Link the shared agents (`igel-agent`) into Claude Code and Codex:
+
+   ```sh
+   ~/.pi/agent/agents/link.sh
+   ```
+
 Start pi. It fetches the packages listed in `settings.json` on first run.

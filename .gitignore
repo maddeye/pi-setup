@@ -9,6 +9,7 @@
 !tsconfig.json
 !extensions/
 !skills/
+!agents/
 
 # Installed dependencies (one npm install at the root)
 node_modules/
