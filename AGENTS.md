@@ -1,8 +1,15 @@
 # Personal Preferences
 
 ## Code Style
-- Always strive for concise, simple solutions.
-- If a problem can be solved i a simpler way, propsoe it.
+- Strive for concise, simple solutions. If a simpler way exists, propose it.
+- Don't preserve complexity because it exists; don't add machinery because it looks impressive. Find the real constraint, then the smallest correct model.
+- Fight scope creep: honor intent minimally and realistically.
+- No comment by default. Only for constraints, quirks, or invariants the code can't show (1–4 lines).
+
+## Safety
+- Never kill processes by name/path pattern (`pkill -f`, `pgrep | kill`). Kill only PIDs you spawned or your port's owner.
+- Never commit plans, research notes, or scratch files.
+- If a rule here conflicts with the task, say so and ask before breaking it.
 
 ## General preferences
 - If asked to do too much work at once, stop and state that clearly.
