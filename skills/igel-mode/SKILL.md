@@ -27,6 +27,9 @@ The Principles section below grounds every trigger. In your reply, name each pri
 Remaining triggers:
 - Nontrivial change, architecture decision, or "are we sure?" → the **how** skill.
 - Any code → name the data shape first, and choose its organizing structure per **principle-model-the-domain**.
+- Framework or library code whose correctness depends on the installed version → the **source-driven** skill.
+- An endpoint, job, queue, retry, or external call that runs in production → the **observability** skill.
+- Renaming or dropping a shape an old reader outlives the deploy for (DB column, wire format, event schema, public API) → the **expand-contract** skill.
 - Any prose surface → the **unslop** skill. Your reply is a prose surface. Write it per **Writing the reply**. Agent-facing prose also follows the **writing-for-agent** skill.
 - Docs, RFCs, readmes, PR descriptions, or commit messages → the **technical-writing** skill (`/technical-writing`).
 - Before commit → the `deslop` skill (`/deslop`).
